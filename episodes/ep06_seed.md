@@ -183,3 +183,7 @@
   - 腳本只讓栗栗「忘記了一顆」，沒有說松鼠很健忘；咕咕爺爺只說「大橡樹以前也是一顆小小的橡實」，沒有說是誰埋的。
 - 橡樹要長很多年才會長大。腳本只說「很久很久以前」「一天一天，慢慢長大」，沒有給年數。
 - 2026-10-18 整季統一兩句樣板（見 `assets/SOURCES.md`）：結尾「晚安，為什麼森林。」換成 ep02 那次（旁白批次切點檔最後一行 `音效:晚安森林`，前面加 `[音量 -3dB]`，跟 ep02 一樣大聲），咕咕爺爺「晚安，栗栗。」換成 ep10 那次（咕咕爺爺批次切點檔最後一行 `音效:晚安栗栗`）。其他句子照原本的位置，`--offline` 重新輸出。
+
+**著色畫提示詞（Coloring page prompt）**
+畫面：栗栗和棉棉蹲在大橡樹下，看泥土裡冒出的小芽和旁邊裂開的橡實
+> Black and white coloring page for kids aged 3–6, clean thick black outlines, no shading, no gray, no filled black areas, pure white background, large simple shapes that are easy to color, cute storybook style. Portrait 4:5. A small squirrel with a big curly fluffy tail, pointed ears with little tufts, big round eyes, smiling, and a small fluffy bunny with long upright ears, round body, big round eyes, crouching side by side under a big oak tree, looking down in wonder at one tiny sprout growing from the soil in the front center of the picture. The sprout is drawn large and clear, with a short stem and two small leaves, and a big cracked-open acorn lying right beside it. The ground is left white with only a few simple outlined pebbles and small tufts of grass. The big oak tree has a round hollow in its trunk and a few large simple leaves, and the sky is left white (not black), with a crescent moon and a few simple outlined stars. Keep the characters large and the background simple. No text, no letters, no numbers anywhere. Use the attached character sheet as reference for the characters' look.

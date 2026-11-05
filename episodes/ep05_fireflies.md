@@ -181,3 +181,7 @@
 - 台灣約有 65 種螢火蟲，3 到 5 月是春季主要賞螢期（不同種類四季都有）。來源：農業部農村發展及水土保持署「農業易遊網」螢火蟲季 https://ezgo.ardswc.gov.tw/fireflyseason/Home/About 。只用在節目說明的爸媽小提醒，腳本沒有提。
 - 腳本沒有寫：螢火蟲其實是甲蟲、不是蒼蠅；幼蟲也會發光；有些幼蟲住在水裡。很有趣，但會變成新的「驚喜」，可以放在節目說明延伸。
 - 2026-10-18 整季統一兩句樣板（見 `assets/SOURCES.md`）：結尾「晚安，為什麼森林。」換成 ep02 那次（旁白批次切點檔最後一行 `音效:晚安森林`，前面加 `[音量 -3dB]`，跟 ep02 一樣大聲），咕咕爺爺「晚安，栗栗。」換成 ep10 那次（咕咕爺爺批次切點檔最後一行 `音效:晚安栗栗`）。其他句子照原本的位置，`--offline` 重新輸出。
+
+**著色畫提示詞（Coloring page prompt）**
+畫面：栗栗和棉棉坐在小溪邊的大石頭上，看身邊飛舞的螢火蟲
+> Black and white coloring page for kids aged 3–6, clean thick black outlines, no shading, no gray, no filled black areas, pure white background, large simple shapes that are easy to color, cute storybook style. Portrait 4:5. A small squirrel with a big curly fluffy tail, pointed ears with little tufts, big round eyes, smiling, and a small fluffy bunny with long upright ears, round body, big round eyes, sitting side by side on a big smooth rock beside a small gentle stream, looking up happily at the fireflies. Five or six cute round fireflies with small wings, each large enough to color, flying around them; each firefly's glowing tail is a simple white outlined circle with a few short lines around it, not filled in. The stream is a simple curving band with a few wavy outlines, with tall grass on the bank. The sky is left white (not black), with a crescent moon and a few simple outlined stars. Keep the characters large and the background simple. No text, no letters, no numbers anywhere. Use the attached character sheet as reference for the characters' look.
