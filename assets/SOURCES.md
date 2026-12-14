@@ -18,6 +18,7 @@
 | 輕風 | `wind_gentle.wav` | CC0 | kyles | [Freesound #454360](https://freesound.org/people/kyles/sounds/454360/) | wind light calm soft breeze，1:16。ep10 起用（第 19、23 集也會用）。目前用 Freesound 試聽版（mp3 128kbps）轉 wav，之後可換原檔；換檔不影響 TTS 快取，--offline 重新組裝即可。**Freesound 需登入才能下載原檔** |
 | 落葉 | `leaves_rustle.wav` | CC0 | Borgory | [Freesound #751473](https://freesound.org/people/Borgory/sounds/751473/) | Soft Wind in the Trees - Leaves rustle，2:27。ep10 用。`screen_audio.py` 在 42.7、103–105 秒有幾個低頻（30–150 Hz）的風壓起伏，不是鳥叫或碰撞聲。目前用 Freesound 試聽版（mp3 128kbps）轉 wav，之後可換原檔；換檔不影響 TTS 快取，--offline 重新組裝即可。**Freesound 需登入才能下載原檔** |
 | 小雨 | `rain_light.wav` | CC0 | felix.blume | [Freesound #512334](https://freesound.org/people/felix.blume/sounds/512334/) | Light rain in a field of bananas trees（墨西哥 Veracruz），原長 10 分鐘，取 190–490 秒共 5 分鐘：`screen_audio.py` 在 134.3 秒有一個 +20.5 dB、音高很強的聲音（像鳥叫），這段之後幾乎沒有突發聲。錄音描述是雨落在香蕉葉上（還沒試聽）。ep11 用。目前用 Freesound 試聽版（mp3 128kbps）轉 wav，之後可換原檔（同樣取 190–490 秒）；換檔不影響 TTS 快取，--offline 重新組裝即可。**Freesound 需登入才能下載原檔** |
+| 冬夜 | `winter_night.wav` | CC0 | Kinoton | [Freesound #352436](https://freesound.org/people/Kinoton/sounds/352436/) | Forest, Winter, Light Wind，56 秒（一月的安靜森林，輕風吹過樹葉）。ep14 起用（第 20 集也會用）。作者描述有「一些鳥、遠處的鄉間道路」，`screen_audio.py` 沒有找到突發聲（0 個），整體 -38 LUFS。使用者試聽：3–4 秒有一個像鳥叫的聲音，但不突兀，先用（2026-11-23）。目前用 Freesound 試聽版（mp3 hq）轉 wav，之後可換原檔；換檔不影響 TTS 快取，--offline 重新組裝即可。**Freesound 需登入才能下載原檔** |
 
 ## 放慢的環境音（自製，不進版控）
 
@@ -61,6 +62,8 @@ ep03 第二次生成（2026-10-05）的 `<yawn>` 都只念成一小口氣，聽�
 
 音量調整 = 新版同一角色說話的音量 − 舊版同一角色說話的音量（只算有聲音的 20ms 格），讓哈欠跟新版的台詞一樣大聲。處理：ffmpeg `atrim`、`volume`、淡入 0.03 秒、淡出 0.08 秒、升取樣到 24kHz。舊版有混背景，所以哈欠底下帶著約 -50 dB 的蟲鳴。
 
+英文版 ep03（2026-11-01）：棉棉第 4 句「…Now I want to yawn again. <yawn>」的哈欠念得不像（使用者試聽指出），換成同一批第 1 句「Ahh…… I'm so sleepy. <yawn>」的哈欠。從棉棉的原始批次音檔（`build/segments/batch_4ef90578bd3236d4.wav`，24kHz）切 4.20–6.30 秒成 `yawn_mumu_en.wav`（腳本名稱 `哈欠棉棉英`，2.10 秒），不調音量（同一批、同一角色），淡入 0.03 秒、淡出 0.08 秒。人工切點檔的秒數必須由小到大，不能往回接同一批前面的聲音，所以存成素材用 `音效:哈欠棉棉英` 接。批次快取在 `build/`（不進版控），所以這個檔進版控。
+
 ## 「晚安，為什麼森林」（自製，進版控，ep03 起的樣板）
 
 2026-10-18 使用者選定 ep02 旁白念的那次當作樣板，ep03–ep13 結尾的「晚安，為什麼森林。」全部換成它，之後的新集數也用它。從 ep02 旁白的**原始批次音檔**（`build/segments/batch_dc87c2a664a96ddb.wav`，24kHz）照 ep02 成品自動切句的位置切 126.51–129.11 秒成 `narrator_goodnight_forest.wav`（腳本名稱 `晚安森林`，2.60 秒），不調音量、不淡入淡出（前後約 -47 dB）。用原始批次的理由見下面栗栗那段。每集旁白批次的人工切點檔最後一行寫 `音效:晚安森林`，整句換掉；腳本在這句前面加 `[音量 -3dB]`，跟 ep02 成品裡一樣大聲（ep02 這句是 -3 dB）。
@@ -76,6 +79,10 @@ ep12 栗栗把「棉棉，晚安……」念成「咪咪晚安」（使用者試
 2026-10-18 使用者選定 ep10 咕咕爺爺念的那次當作樣板，ep03–ep13 全部換成它，之後的新集數也用它（ep04、ep08、ep11 原本這句前面都有一聲嘆氣或吸氣，換掉後一起消失）。從 ep10 咕咕爺爺的**原始批次音檔**（`build/segments/batch_94a20d04b05ebd22.wav`，24kHz）切 192.02–194.05 秒成 `gugu_goodnight_lili.wav`（腳本名稱 `晚安栗栗`，2.03 秒）：就是 ep10 剪掉嘆氣（190.15–191.2 秒）之後的那段，不調音量、不淡入淡出。每集咕咕爺爺批次的人工切點檔最後一行寫 `音效:晚安栗栗`，整句換掉；這句每集都是 `[音量 0dB]`，跟 ep10 一樣，不用另外調。
 
 舊版（已換掉，git 歷史裡有）：ep13 時用 ep12 那次（ep12 批次 154.60–156.85 秒）。
+
+## 咕咕爺爺「Good night, Lili.」（英文版，自製，進版控，英文 ep09 起的樣板）
+
+2026-11-16 英文 ep09 咕咕爺爺把這句念成「Good night, Lila」（使用者試聽指出）。把英文 ep01–ep08 的這句都切出來做語音辨識，8 次都聽成 good night lily；使用者試聽後選 ep02 那次，英文 ep09 起每集都換成它（ep01–ep08 已上架，沒有改）。從英文 ep02 咕咕爺爺的**原始批次音檔**（`build/segments/batch_8583f0d5ac0795ed.wav`，24kHz）照 ep02 成品自動切句的位置切 129.37–130.35 秒成 `gugu_goodnight_lili_en.wav`（腳本名稱 `晚安栗栗英`，0.98 秒），不調音量、不淡入淡出（前後約 -55～-65 dB）。每集英文版咕咕爺爺批次的人工切點檔最後一行寫 `音效:晚安栗栗英`，整句換掉；這句是 `[音量 0dB]`，跟英文 ep02 一樣。
 
 Wikimedia Commons 的檔案：在頁面上點「Download」或「Original file」即可下載，不用登入。
 
@@ -95,6 +102,7 @@ Wikimedia Commons 的檔案：在頁面上點「Download」或「Original file�
 - [Gentle Stream](https://freesound.org/people/BurghRecords/sounds/446019/)（BurghRecords）：15.6、19.7、21、23.3 秒有鳥叫（約 1.8kHz／6kHz，比水聲大 8–11 dB），試聽時很突兀
 - [Stream River Water Up Close](https://freesound.org/people/jackthemurray/sounds/433589/)：水聲起伏大，一分鐘約 20 次突出的潺潺聲
 - Commons 的 [Hemlock stream](https://commons.wikimedia.org/wiki/File:Hemlock_stream.ogg)：8kHz、嚴重削峰
+- 冬夜（ep14 找的，都是 CC0）：[Quiet Winter Night with Light Snow & Wind](https://freesound.org/people/TSP-Talk/sounds/845502/)（TSP-Talk）突發聲每分鐘 13 個，53.3 秒有 +23.7 dB、帶音高的聲音；[sfx_amb_forest_winter_night](https://freesound.org/people/bajko/sounds/378048/)（bajko）沒有突發聲但只有 -67.6 LUFS，拉到背景音量會變成麥克風底噪；[Snow Falling In Scotland](https://freesound.org/people/BurghRecords/sounds/551118/) 每分鐘 16 個高頻突發聲；[silent windy pine forest](https://freesound.org/people/bruno.auzet/sounds/670307/) 風聲起伏大、偶爾有鳥叫
 
 挑選新素材時，可以先下載 Freesound 頁面上的試聽 mp3（不用登入），分析有沒有「突然變大聲、又帶音高」的段落（鳥叫、蛙叫、人聲）。
 
