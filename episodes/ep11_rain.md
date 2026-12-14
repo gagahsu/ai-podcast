@@ -153,13 +153,32 @@
 
 **下集預告放在節目說明，不放在音檔裡。** 睡前最後一句話不要讓孩子開始想新問題。
 
-**節目說明（Show notes）草稿**
-> 下小雨的晚上，栗栗和棉棉躲在大橡樹下，發現雨落在葉子上、泥土上、小水窪裡，聲音都不一樣。雨滴明明都一樣，為什麼聲音不一樣？咕咕爺爺說：雨滴自己是安安靜靜的，要碰到東西才會唱歌，而水面上的雨聲，有好多是小小的空氣泡泡在唱歌。最後，大家一起閉上眼睛，聽雨。
-> 本集知識點：雨聲來自雨滴撞擊東西的聲音。打在葉子這類有彈性的東西上，會讓它震動發聲；落在泥土、草地這類鬆軟多孔的地面，聲音被吸收一部分，聽起來比較低、比較悶。雨滴落到水面時，常會帶進一顆微小的氣泡，氣泡振動發出聲音；科學家錄水下的雨聲，發現小雨滴的聲音主要來自這些氣泡。
-> 爸媽小提醒：下雨天，可以和孩子一起躺著聽雨，猜猜看雨落在哪裡：窗戶、屋簷、樹葉、雨棚……不用答對，聽著聽著就放鬆了。白天也可以玩：用滴管或湯匙把水滴在盤子、毛巾、一碗水裡，聽聽聲音哪裡不一樣。
-> 故事約 7 分半，之後是 10 分鐘的助眠環境音（放慢的蟲鳴＋流水），最後 3 分鐘慢慢淡出。全長約 18 分鐘。
-> 本節目故事由人與 AI 共同創作，聲音由 AI（Gemini TTS）生成。
-> 下集預告：為什麼貓咪會呼嚕呼嚕？
+**節目說明（Show notes）**（照 `/new-episode` 樣板，長度照實際生成結果）
+```
+[CHT] 為什麼森林｜第 11 集：為什麼下雨會有聲音？
+
+給 3–6 歲孩子在床上聽的睡前科學小故事。故事約 7 分半，之後接 10 分鐘助眠環境音，陪孩子慢慢睡著。
+
+下小雨的晚上，栗栗和棉棉躲在大橡樹下，發現雨落在葉子上、泥土上、小水窪裡，聲音都不一樣。雨滴明明都一樣，為什麼聲音不一樣？咕咕爺爺說，雨滴自己是安安靜靜的，原來小水窪裡的雨聲，是……最後，大家一起閉上眼睛，靜靜地聽雨。
+
+🌧️ 本集知識點
+雨滴從天上掉下來的時候，自己幾乎沒有聲音，要碰到東西才會發出聲音。打在葉子上，葉子會輕輕抖動，聲音清清脆脆；落在泥土、草地上，軟軟的泥土會把聲音吸走一些，聽起來悶悶的（鬆軟多孔的地面會吸收一部分聲音）。雨滴掉進水裡時，常會帶進一顆很小的空氣泡泡，泡泡在水裡抖動，發出小小的、亮亮的聲音（科學家錄水面下的雨聲，發現小雨滴的聲音主要來自這些泡泡；不是每一滴雨都會帶進泡泡，水面的雨聲也包含雨滴撞擊的聲音）。
+
+👨‍👩‍👧 爸媽小提醒
+下雨的晚上，可以和孩子一起躺著、閉上眼睛聽雨，猜猜看雨落在哪裡：窗戶、屋簷、樹葉、雨棚……不用猜對，跟著雨聲慢慢呼吸就好。白天也可以玩：用湯匙把水滴在盤子、毛巾、一碗水裡，聽聽聲音哪裡不一樣。
+
+⏱ 故事約 7 分 30 秒，之後是 10 分鐘的助眠環境音（放慢的蟲鳴＋流水），最後 3 分鐘慢慢淡出。全長約 17 分半。
+
+本節目故事由人與 AI 共同創作，聲音由 AI（Gemini TTS）生成。
+
+下集預告：為什麼貓咪會呼嚕呼嚕？
+
+📷 Instagram：@whyforest.tw
+
+副標題（Subtitle）：睡前科學故事：為什麼下雨會有聲音？
+摘要（Summary）：下小雨的晚上，栗栗和棉棉躲在大橡樹下，發現雨落在葉子上、泥土上、小水窪裡，聲音都不一樣。咕咕爺爺說了雨聲的小祕密，還帶大家閉上眼睛，跟著雨聲慢慢呼吸。故事約 7 分半，之後接 10 分鐘助眠環境音。
+關鍵字（Tags）：睡前故事, 兒童 podcast, 助眠故事, 科普, 親子, 學齡前, 為什麼, 為什麼森林, 下雨, 雨聲, 聲音
+```
 
 **和第 10 集的差異**
 - 題目是天氣（照 TOPICS.md 季度規劃），跟第 9 集（身體）、第 10 集（植物）不同領域。第一季第一次做天氣題。
@@ -197,3 +216,7 @@
   - 「葉子一抖，就發出清清脆脆的聲音」是簡化：聲音同時來自撞擊和葉子的振動。葉子的聲音其實也會因為葉子大小、軟硬而不同。
 - 「大橡樹的葉子，像一把大大的傘」：茂密的樹冠可以擋住一部分雨（小雨時樹下比較乾），常見的生活經驗。
 - 2026-10-18 整季統一兩句樣板（見 `assets/SOURCES.md`）：結尾「晚安，為什麼森林。」換成 ep02 那次（旁白批次切點檔最後一行 `音效:晚安森林`，前面加 `[音量 -3dB]`，跟 ep02 一樣大聲），咕咕爺爺「晚安，栗栗。」換成 ep10 那次（咕咕爺爺批次切點檔最後一行 `音效:晚安栗栗`）。原本咕咕爺爺這句前面有一小聲氣音，換掉後就沒有了。其他句子照原本的位置，`--offline` 重新輸出。
+
+**著色畫提示詞（Coloring page prompt）**
+畫面：栗栗和棉棉躲在大橡樹下，大大的葉子像傘一樣幫他們擋雨，一起聽雨落在葉子上和旁邊的小水窪裡
+> Black and white coloring page for kids aged 3–6, clean thick black outlines, no shading, no gray, no filled black areas, pure white background, large simple shapes that are easy to color, cute storybook style. Portrait 4:5. A small squirrel with a big curly fluffy tail, pointed ears with little tufts, big round eyes, smiling, and a small fluffy bunny with long upright ears, round body, big round eyes, sitting side by side under a big oak tree on a gentle rainy evening, sheltered and dry, listening happily with their eyes half closed. Above them, the oak tree's branches spread out like a big umbrella, with a few large simple outlined leaves. Gentle rain falls around them as simple outlined teardrop-shaped raindrops, each big enough to color, a few of them landing on the leaves. Beside them on the ground, one small round puddle with two or three simple ripple circles and a couple of tiny bubbles. A few tufts of grass and two or three small pebbles. The sky is left white (not black), no lightning, no dark clouds. Keep the characters large and the background simple. No text, no letters, no numbers anywhere. Use the attached character sheet as reference for the characters' look.

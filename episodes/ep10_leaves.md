@@ -145,13 +145,32 @@
 
 **下集預告放在節目說明，不放在音檔裡。** 睡前最後一句話不要讓孩子開始想新問題。
 
-**節目說明（Show notes）草稿**
-> 秋天的傍晚，一片黃黃的葉子飄下來，落在棉棉的耳朵上。夏天明明是綠色的葉子，為什麼秋天會變黃？咕咕爺爺說了一個祕密：黃色一直都藏在葉子裡面喔。最後，大家一起當一片小葉子，在風裡慢慢地飄下來。
-> 本集知識點：葉子裡的葉綠素是綠色的，負責用陽光把水和二氧化碳做成養分；葉子裡也有黃色、橘色的類胡蘿蔔素（紅蘿蔔的顏色就是它），平常被大量的綠色蓋住。秋天日照變短、氣溫變低，樹停止製造養分，葉綠素分解，黃色就顯現出來（紅色則是秋天另外產生的色素）。落葉前，樹會把葉子裡的養分收回來儲存，再在葉柄長出一層「離層」，讓葉子落下。
-> 爸媽小提醒：白天散步時，可以和孩子撿幾片不同顏色的葉子，比比看哪一片最綠、哪一片最黃。台灣平地很多樹是常綠的，不太會整棵變黃；可以找找看欖仁樹、楓香、落羽松，或是公園裡的銀杏。睡前只要聽故事、想像就好。
-> 故事約 8 分鐘，之後是 10 分鐘的助眠環境音（放慢的蟲鳴＋流水），最後 3 分鐘慢慢淡出。全長約 18 分鐘。
-> 本節目故事由人與 AI 共同創作，聲音由 AI（Gemini TTS）生成。
-> 下集預告：為什麼下雨會有聲音？
+**節目說明（Show notes）**（照 `/new-episode` 樣板，長度照實際生成結果）
+```
+[CHT] 為什麼森林｜第 10 集：為什麼葉子秋天會變黃？
+
+給 3–6 歲孩子在床上聽的睡前科學小故事。故事約 8 分鐘，之後接 10 分鐘助眠環境音，陪孩子慢慢睡著。
+
+秋天的傍晚，一片黃黃的葉子飄下來，落在棉棉的耳朵上。夏天明明是綠色的葉子，為什麼秋天會變黃？咕咕爺爺說了一個祕密，原來黃色一直都……最後，大家一起當一片小小的葉子，在風裡慢慢地飄下來。
+
+🍂 本集知識點
+葉子裡有好多綠綠的小東西（葉綠素），會用陽光幫大樹做食物。葉子裡本來就藏著黃色和橘色（類胡蘿蔔素，紅蘿蔔的橘色就是它），夏天被大量的綠色蓋住了。秋天白天變短、天氣變涼，葉子不再做食物，綠色慢慢分解不見，黃色就露出來了（紅色、紫色是秋天另外產生的色素，故事裡沒有提）。落葉前，大樹會把葉子裡的養分收回來存起來，再讓葉子落下，冬天休息，春天再長新葉子。
+
+👨‍👩‍👧 爸媽小提醒
+睡前可以和孩子一起當一片小葉子：閉上眼睛、身體不動，想像在風裡輕輕晃一晃，慢慢吐一口氣，往左飄一點、往右飄一點，最後落在軟軟的被子裡。白天散步時，也可以撿幾片不同顏色的葉子比比看；台灣平地很多樹是常綠的，可以找找欖仁樹、楓香、落羽松或銀杏。
+
+⏱ 故事約 8 分 25 秒，之後是 10 分鐘的助眠環境音（放慢的蟲鳴＋流水），最後 3 分鐘慢慢淡出。全長約 18 分鐘。
+
+本節目故事由人與 AI 共同創作，聲音由 AI（Gemini TTS）生成。
+
+下集預告：為什麼下雨會有聲音？
+
+📷 Instagram：@whyforest.tw
+
+副標題（Subtitle）：睡前科學故事：為什麼葉子秋天會變黃？
+摘要（Summary）：一片黃葉子落在棉棉的耳朵上，栗栗好奇：夏天明明是綠色的，為什麼秋天會變黃？咕咕爺爺說了一個藏在葉子裡的祕密，還帶大家當一片小葉子，在風裡慢慢地飄下來。故事約 8 分鐘，之後接 10 分鐘助眠環境音。
+關鍵字（Tags）：睡前故事, 兒童 podcast, 助眠故事, 科普, 親子, 學齡前, 為什麼, 為什麼森林, 秋天, 葉子, 落葉
+```
 
 **和第 9 集的差異**
 - 題目是植物（照 TOPICS.md 季度規劃），跟第 8 集（動物）、第 9 集（身體）不同領域。上一次植物題是第 6 集（種子）。
@@ -190,3 +209,7 @@
 - 使用者試聽：咕咕爺爺「晚安，栗栗」前面有一聲嘆氣。寫人工切點 `build/segments/batch_94a20d04b05ebd22.cuts.txt`，第 16 句從 192.02 秒開始（剪掉開頭約 1.85 秒的嘆氣和靜音），其他 15 句照自動切的位置，逐句核對都對得上。
 - 2026-10-18 使用者一度把結尾換成 ep09 那次，同日改成下面的整季樣板。
 - 2026-10-18 整季統一兩句樣板（見 `assets/SOURCES.md`）：結尾「晚安，為什麼森林。」換成 ep02 那次（旁白批次切點檔最後一行 `音效:晚安森林`，前面加 `[音量 -3dB]`，跟 ep02 一樣大聲），咕咕爺爺「晚安，栗栗。」換成 ep10 那次（咕咕爺爺批次切點檔最後一行 `音效:晚安栗栗`）。其他句子照原本的位置，`--offline` 重新輸出。
+
+**著色畫提示詞（Coloring page prompt）**
+畫面：秋天的傍晚，栗栗和棉棉在大橡樹下，一片葉子飄落在棉棉的耳朵上，旁邊有一小堆撿來的橡實
+> Black and white coloring page for kids aged 3–6, clean thick black outlines, no shading, no gray, no filled black areas, pure white background, large simple shapes that are easy to color, cute storybook style. Portrait 4:5. Under a big oak tree on a cool autumn evening, a small squirrel with a big curly fluffy tail, pointed ears with little tufts, big round eyes, smiling, and a small fluffy bunny with long upright ears, round body, big round eyes, sitting side by side on the grass. One large leaf has just landed on top of the bunny's long ear, and both of them are looking up at it with surprised happy smiles. Several large simple leaves are gently falling through the air around them, each big enough to color, with a few more leaves lying on the ground. Next to them, a small pile of four or five acorns. Show the tree simply: thick bark lines, a round hollow in the trunk, and a few big branches. The sky is left white (not black), with a crescent moon and a few simple outlined stars. Keep the characters large and the background simple. No text, no letters, no numbers anywhere. Use the attached character sheet as reference for the characters' look.

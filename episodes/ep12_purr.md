@@ -144,13 +144,32 @@
 
 **下集預告放在節目說明，不放在音檔裡。** 睡前最後一句話不要讓孩子開始想新問題。
 
-**節目說明（Show notes）草稿**
-> 回家的路上，栗栗和棉棉在小木屋的屋簷下，看到一隻縮成毛球睡覺的小花貓，身體裡傳來「呼嚕呼嚕」的聲音。小花貓的肚子裡，是不是藏著一個小馬達？咕咕爺爺說，呼嚕聲是從喉嚨來的，小貓咪出生沒幾天就會了。最後，大家一起學貓咪，輕輕地呼嚕，慢慢地呼吸。
-> 本集知識點：貓咪的呼嚕聲由喉嚨裡的喉部（聲帶）發出，吸氣和吐氣時都會振動，嘴巴閉著也能一直呼嚕；頻率很低（約 25–150 赫茲，比人說話最低的聲音還低）。2023 年的研究發現，貓的聲帶裡有一小塊特別的組織，讓它能發出這麼低的聲音。小貓出生幾天後就會呼嚕，喝奶時也會呼嚕。貓咪滿足、放鬆時常會呼嚕，但有時緊張、不舒服也會呼嚕，可能是在安撫自己。
-> 爸媽小提醒：睡前可以和孩子一起「學貓咪呼嚕」：閉上嘴巴，用鼻子吐氣時輕輕哼一個低低的長音，把手放在胸口感覺震動，再一次比一次小聲，最後只剩呼吸。家裡有貓的話，白天可以輕輕把手放在貓咪身上，感覺呼嚕的震動。
-> 故事約 8 分鐘，之後是 10 分鐘的助眠環境音（放慢的蟲鳴＋流水），最後 3 分鐘慢慢淡出。全長約 18 分鐘。
-> 本節目故事由人與 AI 共同創作，聲音由 AI（Gemini TTS）生成。
-> 下集預告：為什麼抱抱會覺得安心？
+**節目說明（Show notes）**（照 `/new-episode` 樣板，長度照實際生成結果：最後一句台詞結束在 8:03，全長 18:07）
+```
+[CHT] 為什麼森林｜第 12 集：為什麼貓咪會呼嚕呼嚕？
+
+給 3–6 歲孩子在床上聽的睡前科學小故事。故事約 8 分鐘，之後接 10 分鐘助眠環境音，陪孩子慢慢睡著。
+
+回家的路上，栗栗和棉棉在小木屋的屋簷下，看到一隻縮成毛球睡覺的小花貓，身體裡傳來「呼嚕呼嚕」的聲音。小花貓的肚子裡，是不是藏著一個小小的馬達？咕咕爺爺說，呼嚕聲其實是從……最後，大家一起學貓咪，輕輕地呼嚕，慢慢地呼吸。
+
+🐱 本集知識點
+貓咪的呼嚕聲是從喉嚨裡發出來的（喉嚨裡的聲帶在振動）。貓咪吸氣的時候會呼嚕，吐氣的時候也會呼嚕，所以呼嚕聲可以一直不停，而且呼嚕的時候嘴巴是閉著的。呼嚕聲很低沉（大約每秒振動 25–150 次；2023 年的研究發現，貓的聲帶裡有一小塊特別的軟墊，讓牠能發出這麼低的聲音）。小貓咪出生沒幾天、眼睛還沒張開就會呼嚕，喝奶的時候也會呼嚕（有人認為這是小貓和媽媽之間的訊號，科學家還在研究）。貓咪覺得舒服、安心的時候，常常會呼嚕呼嚕（不過貓咪緊張、不舒服的時候有時也會呼嚕，可能是在安撫自己，故事裡沒有提）。
+
+👨‍👩‍👧 爸媽小提醒
+睡前可以和孩子一起「學貓咪呼嚕」：閉上嘴巴，用鼻子吐氣時輕輕哼一個低低的長音，把手放在胸口感覺震動，再一次比一次小聲，最後只剩慢慢的呼吸。家裡有貓的話，白天可以輕輕把手放在貓咪身上，感覺呼嚕的震動。
+
+⏱ 故事約 8 分 05 秒，之後是 10 分鐘的助眠環境音（放慢的蟲鳴＋流水），最後 3 分鐘慢慢淡出。全長約 18 分鐘。
+
+本節目故事由人與 AI 共同創作，聲音由 AI（Gemini TTS）生成。
+
+下集預告：為什麼抱抱會覺得安心？
+
+📷 Instagram：@whyforest.tw
+
+副標題（Subtitle）：睡前科學故事：為什麼貓咪會呼嚕呼嚕？
+摘要（Summary）：回家的路上，栗栗和棉棉在屋簷下遇到一隻縮成毛球睡覺的小花貓，身體裡傳來呼嚕呼嚕的聲音。咕咕爺爺說了呼嚕聲的小祕密，還帶大家學貓咪輕輕地呼嚕，慢慢地呼吸。故事約 8 分鐘，之後接 10 分鐘助眠環境音。
+關鍵字（Tags）：睡前故事, 兒童 podcast, 助眠故事, 科普, 親子, 學齡前, 為什麼, 為什麼森林, 貓咪, 呼嚕, 動物
+```
 
 **和第 11 集的差異**
 - 題目是動物（照 TOPICS.md 季度規劃），跟第 10 集（植物）、第 11 集（天氣）不同領域。上一次動物題是第 8 集（貓頭鷹）。
@@ -194,3 +213,7 @@
 - 呼嚕頻率約 25–150 赫茲：來源同上的搜尋摘要（CFA、維也納大學）；只放在節目說明。
 - 小實驗的「哼一個長音、胸口會震動」：人哼歌時胸腔會共振，是生活經驗；拿來比喻呼嚕，不是說人的哼聲跟貓的呼嚕原理一樣。
 - 2026-10-18 整季統一兩句樣板（見 `assets/SOURCES.md`）：結尾「晚安，為什麼森林。」換成 ep02 那次（旁白批次切點檔最後一行 `音效:晚安森林`，前面加 `[音量 -3dB]`，跟 ep02 一樣大聲），咕咕爺爺「晚安，栗栗。」換成 ep10 那次（咕咕爺爺批次切點檔最後一行 `音效:晚安栗栗`）。其他句子照原本的位置，`--offline` 重新輸出。咕咕爺爺批次原本是自動切句，新寫切點檔後第 4 句「可以喔…」（句首有一聲輕笑，跟上架版相同）語音辨識對不上，使用者試聽確認後標「人耳確認」。
+
+**著色畫提示詞（Coloring page prompt）**
+畫面：栗栗和棉棉站在小木屋的屋簷下，輕輕地看著縮成圓圓毛球、正在睡覺的小花貓
+> Black and white coloring page for kids aged 3–6, clean thick black outlines, no shading, no gray, no filled black areas, pure white background, large simple shapes that are easy to color, cute storybook style. Portrait 4:5. Under the low roof of a small wooden cottage at the edge of a forest, a little tabby cat is curled up into a round fluffy ball, sleeping peacefully on a simple doormat, eyes closed, tail wrapped around its body, with a few simple stripes drawn as outlines only. Next to the cat, a small squirrel with a big curly fluffy tail, pointed ears with little tufts, big round eyes, smiling, and a small fluffy bunny with long upright ears, round body, big round eyes, are standing quietly side by side, leaning in gently to listen to the cat, the bunny holding a paw to her mouth as if saying "shh". Show the cottage simply: a slanted roof edge with large wooden planks, one round window, and a wooden wall. A round full moon and a few simple stars in the white sky (the sky is left white, not black), a few tufts of grass on the ground. Keep the three animals large and the background simple. No text, no letters, no numbers, no sound symbols anywhere. Use the attached character sheet as reference for the characters' look.

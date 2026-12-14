@@ -192,3 +192,7 @@
 - 「我們這邊天黑時，地球另一邊是早上」：地球正對面的地方時差約 12 小時。故事的傍晚約 6 點，正對面約早上 6 點，正是起床時間。依據上面「一半白天、一半晚上」的說明推得。
 - 傍晚天空從橘色、紫色變成深藍色，是日常觀察，腳本沒有解釋原因（大氣散射，對 3–6 歲太難）。
 - 2026-10-18 整季統一兩句樣板（見 `assets/SOURCES.md`）：結尾「晚安，為什麼森林。」換成 ep02 那次（旁白批次切點檔最後一行 `音效:晚安森林`，前面加 `[音量 -3dB]`，跟 ep02 一樣大聲），咕咕爺爺「晚安，栗栗。」換成 ep10 那次（咕咕爺爺批次切點檔最後一行 `音效:晚安栗栗`）。其他句子照原本的位置，`--offline` 重新輸出。
+
+**著色畫提示詞（Coloring page prompt）**
+畫面：栗栗和棉棉坐在河邊的大石頭上，看太陽慢慢躲到山的後面
+> Black and white coloring page for kids aged 3–6, clean thick black outlines, no shading, no gray, no filled black areas, pure white background, large simple shapes that are easy to color, cute storybook style. Portrait 4:5. Seen from behind at a slight angle, a small squirrel with a big curly fluffy tail, pointed ears with little tufts, big round eyes, smiling, and a small fluffy bunny with long upright ears, round body, big round eyes, sitting side by side on a big smooth rock beside a small gentle river in the evening, watching the sun slowly set. In the distance, two simple rounded hills, with a big round sun half hidden behind them, drawn as an outlined half circle with a few short straight rays. The river is a simple curving band with a few wavy outlines and two or three small sparkle lines on the water. Tall grass and a few round pebbles on the riverbank. The sky is left white (not black), with a few large simple outlined clouds. Keep the characters large and the background simple. No text, no letters, no numbers anywhere. Use the attached character sheet as reference for the characters' look.

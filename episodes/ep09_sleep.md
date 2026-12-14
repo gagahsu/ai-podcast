@@ -144,13 +144,32 @@
 
 **下集預告放在節目說明，不放在音檔裡。** 睡前最後一句話不要讓孩子開始想新問題。
 
-**節目說明（Show notes）草稿**
-> 今天晚上，棉棉來栗栗的樹洞過夜，可是栗栗還想玩：「睡覺的時候什麼都不能做，為什麼一定要睡覺？」咕咕爺爺告訴他們，睡覺的時候，身體在補力氣、在長大，腦袋也在把今天的事情一件一件收好。最後，大家一起跟身體的每一個地方說晚安。
-> 本集知識點：睡眠讓身體和大腦恢復；兒童在深層睡眠時會分泌生長激素，幫助正常生長；睡覺時大腦會整理白天學到的東西，形成記憶（記憶鞏固），並為隔天的學習做準備。孩子正在快速學習語言、動作和社交技能，所以需要比大人更多的睡眠。
-> 爸媽小提醒：關燈後，可以和孩子一起「跟身體說晚安」：從腳趾、小腿、肚子、手、肩膀，一路說到臉和眼皮，每說一個地方，就讓那裡放軟。也可以聊聊今天做了哪些事，說完就「收進盒子裡」，明天再拿出來。
-> 故事約 8 分半（dry-run 預估，生成後更新），之後是 10 分鐘的助眠環境音（放慢的蟲鳴＋流水），最後 3 分鐘慢慢淡出。全長約 18 分半。
-> 本節目故事由人與 AI 共同創作，聲音由 AI（Gemini TTS）生成。
-> 下集預告：為什麼葉子秋天會變黃？
+**節目說明（Show notes）**（照 `/new-episode` 樣板，長度照實際生成結果）
+```
+[CHT] 為什麼森林｜第 9 集：為什麼我們要睡覺？
+
+給 3–6 歲孩子在床上聽的睡前科學小故事。故事約 8 分鐘，之後接 10 分鐘助眠環境音，陪孩子慢慢睡著。
+
+今天晚上，棉棉來栗栗的樹洞過夜，可是栗栗還想玩：「睡覺的時候什麼都不能做，為什麼一定要睡覺？」咕咕爺爺說，睡覺的時候，身體和腦袋其實都在悄悄地忙……最後，咕咕爺爺帶大家躺好，跟身體的每一個地方，一個一個說晚安。
+
+💤 本集知識點
+睡覺的時候，身體會好好休息，把白天用掉的力氣補回來。小朋友睡得很深的時候，身體會送出幫忙長大的東西（生長激素；白天也會分泌，只是深睡時特別多）。腦袋也沒有閒著，會把今天看到、學到的事情整理好、收起來（記憶鞏固）。孩子正在快速學習語言、動作和跟別人相處，所以需要比大人更多的睡眠。
+
+👨‍👩‍👧 爸媽小提醒
+關燈後，可以和孩子一起「跟身體說晚安」：從腳趾、小腿、肚子、手、肩膀，一路說到臉和眼皮，每說一個地方，就讓那裡放軟。也可以聊聊今天做了哪些事，說完就「收進盒子裡」，明天再拿出來。
+
+⏱ 故事約 8 分 10 秒，之後是 10 分鐘的助眠環境音（放慢的蟲鳴＋流水），最後 3 分鐘慢慢淡出。全長約 18 分鐘。
+
+本節目故事由人與 AI 共同創作，聲音由 AI（Gemini TTS）生成。
+
+下集預告：為什麼葉子秋天會變黃？
+
+📷 Instagram：@whyforest.tw
+
+副標題（Subtitle）：睡前科學故事：為什麼我們一定要睡覺？
+摘要（Summary）：棉棉來栗栗的樹洞過夜，可是栗栗還想玩：「為什麼一定要睡覺？」咕咕爺爺說，睡覺的時候身體和腦袋都在悄悄地忙，還帶大家躺好，跟身體的每一個地方說晚安。故事約 8 分鐘，之後接 10 分鐘助眠環境音。
+關鍵字（Tags）：睡前故事, 兒童 podcast, 助眠故事, 科普, 親子, 學齡前, 為什麼, 為什麼森林, 睡覺, 睡眠, 長大
+```
 
 **和第 8 集的差異**
 - 題目是身體（照 TOPICS.md 季度規劃），跟第 7 集（天文）、第 8 集（動物）不同領域。上一次身體題是第 3 集（打哈欠）。
@@ -188,3 +207,7 @@
 - `tools/trim_tails.py`：沒有要剪的句尾；棉棉第 1 句、栗栗第 3 句分不清句尾，要用耳朵聽。
 - 響度 -17.0 LUFS、真峰值 -1.4 dBTP（跟 ep07、ep08 一樣）。後段旁白約 -20～-22 dB，比中段旁白（-17.5～-18.6 dB）小。
 - 2026-10-18 整季統一兩句樣板（見 `assets/SOURCES.md`）：結尾「晚安，為什麼森林。」換成 ep02 那次（旁白批次切點檔最後一行 `音效:晚安森林`，前面加 `[音量 -3dB]`，跟 ep02 一樣大聲），咕咕爺爺「晚安，栗栗。」換成 ep10 那次（咕咕爺爺批次切點檔最後一行 `音效:晚安栗栗`）。其他句子照原本的位置，`--offline` 重新輸出。
+
+**著色畫提示詞（Coloring page prompt）**
+畫面：栗栗和棉棉躺在樹洞裡的葉子床上，栗栗把尾巴捲起來當小被子，月光照進樹洞
+> Black and white coloring page for kids aged 3–6, clean thick black outlines, no shading, no gray, no filled black areas, pure white background, large simple shapes that are easy to color, cute storybook style. Portrait 4:5. Inside a cozy round tree hollow of a big oak tree, a small squirrel with a big curly fluffy tail, pointed ears with little tufts, big round eyes, peacefully sleeping with a gentle smile, curled up with the fluffy tail wrapped over the body like a little blanket, and a small fluffy bunny with long upright ears, round body, big round eyes closed, sleeping right next to the squirrel. They lie side by side on a soft bed made of a few large simple outlined leaves. Through the round opening of the tree hollow, a crescent moon and a few simple outlined stars can be seen; the sky is left white (not black). A few small acorns lie near the bed. Keep the characters large in the center and the background simple, with only the curved outline of the tree hollow walls. No text, no letters, no numbers anywhere, no "Zzz". Use the attached character sheet as reference for the characters' look.

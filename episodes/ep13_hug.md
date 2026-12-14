@@ -147,14 +147,34 @@
 
 **下集預告放在節目說明，不放在音檔裡。** 睡前最後一句話不要讓孩子開始想新問題。第一季結束的說明也只放在節目說明，音檔跟平常一樣收尾。
 
-**節目說明（Show notes）草稿**
-> 第一季的最後一集。栗栗和棉棉坐在樹洞口，聊起每天睡前媽媽給的抱抱：暖暖的、軟軟的，好安心。為什麼抱抱會讓人安心？咕咕爺爺說，被溫暖地抱著，身體就知道「我很安全」，肩膀鬆開、心也慢慢穩下來；就算媽媽不在旁邊，也可以輕輕抱抱自己。最後，大家一起給自己一個抱抱，慢慢地呼吸。
-> 本集知識點：溫暖的觸摸可以降低跟壓力有關的大腦與心臟活動，並促進催產素（有時被叫作「抱抱荷爾蒙」）分泌。研究發現，孩子在緊張的任務之後被媽媽抱抱，壓力荷爾蒙（皮質醇）比較快降下來。嬰兒被中等力道抱著，比單純被抱在手上更容易平靜，抱太緊效果反而變差。大人把一隻手放在胸口、一隻手放在肚子上的「自我安撫觸摸」，也能降低壓力反應。
-> 爸媽小提醒：睡前給孩子一個不急的、輕輕的抱抱，多抱幾秒。也可以教孩子「自己抱抱自己」：雙手交叉抱住肩膀，或一手放胸口、一手放肚子，感覺手心的溫暖，慢慢呼吸。孩子半夜醒來、爸媽不在身邊時，可以用這個方法讓自己安心。
-> 故事約 7 分 45 秒，之後是 10 分鐘的助眠環境音（放慢的蟲鳴＋流水），最後 3 分鐘慢慢淡出。全長約 18 分鐘。
-> 本節目故事由人與 AI 共同創作，聲音由 AI（Gemini TTS）生成。
-> 第一季到這裡結束，謝謝每天晚上陪栗栗、棉棉和咕咕爺爺一起找答案的你。
-> 下集預告（第二季第一集）：為什麼雪是白色的？
+**節目說明（Show notes）**（照 `/new-episode` 樣板，長度照實際生成結果：最後一句台詞結束在 7:43，全長 17:46。「第一季到這裡結束」那一行和預告的「（第二季第一集，11/30 開播）」是樣板以外多加的，使用者 2026-11-23 確認保留並加上復播日期；2026-11-23 上架）
+```
+[CHT] 為什麼森林｜第 13 集：為什麼抱抱會覺得安心？
+
+給 3–6 歲孩子在床上聽的睡前科學小故事。故事約 8 分鐘，之後接 10 分鐘助眠環境音，陪孩子慢慢睡著。
+
+第一季的最後一集。栗栗和棉棉坐在大橡樹的樹洞口，聊起每天睡前媽媽給的抱抱：暖暖的、軟軟的，好安心。為什麼抱抱會讓人覺得安心？如果媽媽不在旁邊，又該怎麼辦呢？咕咕爺爺說了一個小祕密，還帶大家一起……
+
+🤗 本集知識點
+被溫暖地抱抱時，身體會覺得安全：緊緊的肩膀會鬆開，怦怦跳的心也會慢慢穩下來（溫暖的觸摸可以降低跟壓力有關的身體反應）。身體裡還會送出一種讓人安心的東西（故事裡說的「安心的小東西」，指的是催產素，有時被叫作「抱抱荷爾蒙」；研究發現，孩子在緊張的任務之後被媽媽抱抱，壓力荷爾蒙皮質醇比較快降下來）。抱抱不用很用力，輕輕的、暖暖的最舒服（研究發現，嬰兒被中等力道抱著最容易平靜，抱太緊反而效果變差）。自己輕輕抱住自己，也會安心一點（一手放胸口、一手放肚子的「自我安撫觸摸」，在大人的研究裡也能降低壓力反應；兒童還沒有同類研究）。剛出生的兔寶寶會在窩裡擠成一團，靠彼此的體溫保暖。
+
+👨‍👩‍👧 爸媽小提醒
+睡前給孩子一個不急的、輕輕的抱抱，多抱幾秒。也可以教孩子「自己抱抱自己」：躺在床上，雙手交叉抱住肩膀，或一手放胸口、一手放肚子，感覺手心暖暖的，慢慢呼吸；手累了就放到被子上。孩子半夜醒來、爸媽不在身邊時，也可以用這個方法讓自己安心。
+
+⏱ 故事約 7 分 45 秒，之後是 10 分鐘的助眠環境音（放慢的蟲鳴＋流水），最後 3 分鐘慢慢淡出。全長約 18 分鐘。
+
+本節目故事由人與 AI 共同創作，聲音由 AI（Gemini TTS）生成。
+
+第一季到這裡結束，謝謝每天晚上陪栗栗、棉棉和咕咕爺爺一起找答案的你。
+
+下集預告（第二季第一集，11/30（一）開播）：為什麼雪是白色的？
+
+📷 Instagram：@whyforest.tw
+
+副標題（Subtitle）：睡前科學故事：為什麼抱抱會覺得安心？
+摘要（Summary）：栗栗和棉棉坐在樹洞口，聊起睡前媽媽給的暖暖抱抱。咕咕爺爺說了抱抱讓人安心的小祕密，還帶大家一起給自己一個輕輕的抱抱，慢慢地呼吸。故事約 8 分鐘，之後接 10 分鐘助眠環境音。
+關鍵字（Tags）：睡前故事, 兒童 podcast, 助眠故事, 科普, 親子, 學齡前, 為什麼, 為什麼森林, 抱抱, 安全感, 情緒
+```
 
 **和第 12 集的差異**
 - 題目是生活（照 TOPICS.md 季度規劃，「生活」放在每季最後一集），跟第 11 集（天氣）、第 12 集（動物）不同領域。
@@ -200,3 +220,7 @@
 - 小兔子寶寶擠在一起睡：剛出生的兔寶寶沒辦法自己維持體溫，會在窩裡擠成一團取暖，外圍的寶寶會慢慢往中間鑽。來源：〈Private Heat for Public Warmth: How Huddling Shapes Individual Thermogenic Responses of Rabbit Pups〉*PLoS ONE* (2012) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306396/
   - 腳本說「大家靠在一起，暖暖的，就睡得好好的」，研究講的是保暖，「睡得好好的」是故事的說法。
 - 2026-10-18 整季統一兩句樣板（見 `assets/SOURCES.md`）：結尾「晚安，為什麼森林。」換成 ep02 那次（旁白批次切點檔最後一行 `音效:晚安森林`，前面加 `[音量 -3dB]`，跟 ep02 一樣大聲），咕咕爺爺「晚安，栗栗。」換成 ep10 那次（咕咕爺爺批次切點檔最後一行 `音效:晚安栗栗`）。其他句子照原本的位置，`--offline` 重新輸出。
+
+**著色畫提示詞（Coloring page prompt）**
+畫面：栗栗和棉棉肩膀靠著肩膀，坐在大橡樹的樹洞口，閉著眼睛輕輕地抱住自己；咕咕爺爺在上面的樹枝上陪著他們，天上有圓圓的月亮
+> Black and white coloring page for kids aged 3–6, clean thick black outlines, no shading, no gray, no filled black areas, pure white background, large simple shapes that are easy to color, cute storybook style. Portrait 4:5. At the round opening of a tree hollow in a big oak tree, a small squirrel with a big curly fluffy tail, pointed ears with little tufts, big round eyes, and a small fluffy bunny with long upright ears, round body, big round eyes, sitting side by side with their shoulders gently touching. Both have their eyes peacefully closed with soft smiles, and each is gently hugging themselves with arms crossed over their chest, looking calm and cozy. On a branch higher up the same tree, a big round owl wearing round glasses, ear tufts, kind face, standing on a branch, smiling down at them. A big round full moon and a few simple outlined stars in the sky; the sky is left white (not black). Show the tree simply: thick bark lines, the round hollow opening, and a few large simple leaves. Keep the squirrel and bunny large in the front and the background simple. No text, no letters, no numbers, no hearts or symbols anywhere. Use the attached character sheet as reference for the characters' look.
